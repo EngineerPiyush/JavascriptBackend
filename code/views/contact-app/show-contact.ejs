@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>View Contact</title>
+    <link rel="stylesheet" href="/contactApp/showContact.css" />
+    <script
+      src="https://kit.fontawesome.com/yourkitid.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Contact Details</h1>
+
+      <div class="contact-card">
+        <p><strong>Name: </strong><%= contact.first_name %> <%= contact.last_name %></p>
+        <p><strong>Email: </strong><%= contact.email %></p>
+        <p><strong>Phone: </strong><%= contact.phone %></p>
+        <p><strong>Address: </strong><%= contact.address %></p>
+      </div>
+      <div class="button-group">
+        <a href="/" class="btn cancel-btn">
+          <i class="fa-solid fa-circle-xmark"></i> Cancel
+        </a>
+
+        <a href="/update-contact/<%= contact.id %> " class="btn update-btn">
+          <i class="fa-solid fa-pen-to-square"></i> Update
+        </a>
+
+        <a href="/delete-contact/<%= contact._id %>" class="btn add-btn">
+          <i class="fa-solid fa-user-plus"></i> Delete
+        </a>
+      </div>
+    </div>
+  </body>
+</html>

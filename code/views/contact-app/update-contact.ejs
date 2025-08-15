@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Update Contact</title>
+    <link rel="stylesheet" href="/contactApp/addContact.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="form-container">
+      <h1>Update Their Details ✨</h1>
+      <form action="/update-contact/<%= contact._id%>" method="POST">
+        <div class="form-group">
+          <label for="firstName">First Name</label>
+          <input
+            type="text"
+            id="firstName"
+            value="<%= contact.first_name%>"
+            name="first_name"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="lastName">Last Name</label>
+          <input
+            type="text"
+            id="lastName"
+            value="<%= contact.last_name%>"
+            name="last_name"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input
+            type="email"
+            id="email"
+            value="<%= contact.email%>"
+            name="email"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Phone</label>
+          <input
+            type="tel"
+            id="phone"
+            value="<%= contact.phone%>"
+            name="phone"
+            required
+          />
+        </div>
+        <div class="form-group">
+          <label for="address">Address</label>
+          <input
+            type="textarea"
+            id="address"
+            value="<%= contact.address%>"
+            name="address"
+            required
+          />
+        </div>
+        <button type="submit" class="submit-btn update">
+          <i class="fas fa-sync-alt"></i> Update Contact
+        </button>
+        <a href="/" class="submit-btn cancel-btn">
+          <i class="fa-solid fa-circle-xmark"></i> Cancel
+        </a>
+      </form>
+    </div>
+  </body>
+</html>

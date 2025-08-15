@@ -1,0 +1,20 @@
+.header,
+.footer {
+  align-items: center;
+  background-color: #cccc;
+}
+.header{
+    margin-bottom: 50px;
+}
+.info{
+    display: flex;
+    justify-content: space-between;
+}
+.info .row table{
+    width: 900px;
+}
+
+.info .row img{
+    width: 200px;
+    height: 200px;
+}

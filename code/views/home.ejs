@@ -1,0 +1,17 @@
+<%- include('./header') %>
+<div class="info">
+  <div class="row">
+    <table border="1">
+      <% information.forEach((info)=>{ %>
+      <tr>
+        <td><%= info.name %></td>
+        <td><%= info.age %></td>
+      </tr>
+      <% }) %>
+    </table>
+  </div>
+  <div class="row">
+    <img src="/images/Traveller.png" alt="" />
+  </div>
+</div>
+<%- include('./footer') %>

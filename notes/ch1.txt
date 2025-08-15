@@ -1,0 +1,45 @@
+there are some common methods that we use with res obect 
+
+res.send() = used to send text , html , object , buffers , Array
+res.json()= used to send object in json format 
+note : - res.send() also send object in the form of json 
+res.jsonp() = (json with padding) it is old way used  to bypass cross-origin restrictions  before modern CORS technique 
+res.redirect() used for redirection  there is a option for permanent redirection also we use 301 code in that case
+res.render() = send html from server or we say  open html file using a template engine
+res.download() = to download pdf , music , image , video , exel etc.
+res.sendFile() =  like the download file but not asking to save it in local folder instead it 
+opens the file in browser. 
+res.end() = want to end the response based on some conditions 
+res.sendStatus() = this is used to send the response status of the server
+res.headerSend() = this checks basically weather the response sent or not  
+res.set() = used to set value in a variable 
+res.get() = used to get the value 
+
+Redirection code
+301 => A permanent redirection used when a resource moved to new url
+302 => A temproray redirection used when a resource has been temprorily moved to new url 
+303 => A temproray redirection used after a post or put operation 
+307 => A temproray redirect similar to 302 , but better for sites with non-GET operation 
+308 => The permanent counter part with 307 redirect .
+
+Server response common status code
+201 => if the file is successfully created 
+403 => forbidden(do not have permission to read or write)
+503 => service unavilable (means service are closed or not running)
+504 => gateway timeout( a response time is given to the server if the server were not able
+to respond within that time then bad gateway comes)
+
+Template Engine :
+ejs provides clean and convinient way to create views in express js
+
+Ejs template tag syntax :
+<% %> control flow no output sare condition and controll flow isme likhte hai 
+<% = %> output escaped value safe means if we want to print the variable value with safety
+<%- %> output unescaped value means print the value but not safe . 
+<% -%> removes the following new line
+<%# %> to make comment
+<%_ %> removes whitespace before it 
+<% _%> removes all white space after it 
+
+** these tags are for specially javascript because we can directly write html in ejs file **
+
