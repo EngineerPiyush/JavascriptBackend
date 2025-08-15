@@ -1,3 +1,4 @@
+// you need to learn mongodb concept to understand the database related thing
 const path = require("path");
 const mongoose = require("mongoose");
 const Contact = require("./model/contacts.models");
